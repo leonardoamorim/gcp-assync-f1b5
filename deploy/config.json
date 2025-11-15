@@ -1,0 +1,16 @@
+{
+    "GCP_PROJECT": "",
+    "SERVICE_ACCOUNT": "",
+    "REGION": "",
+    "FUNCTION_NAME_1": "",
+    "BUCKET_NAME": "",
+    "FUNCTION_NAME_2": "",
+    "BUCKET_NAME_TRIGGER": "",
+    "DESTINATION_BUCKET": "",
+    "CALLBACK_NAME": "",
+    "TABLE_STATUS": "",
+    "WRITE_MODE": "",
+    "JOIN_DATASET": "",
+    "IMAGE_NAME": ""
+}
+  
